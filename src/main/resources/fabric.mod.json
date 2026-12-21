@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"liteclient","version":"1.0.0","name":"Lite Client","environment":"client",
+"entrypoints":{"client":["lite.Lite"]},"mixins":["liteclient.mixins.json"],
+"depends":{"minecraft":"1.21.11","fabric-api":"*","fabricloader":">=0.18.0"}}
